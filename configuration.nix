@@ -179,7 +179,7 @@
       vscodium
       google-chrome
       vlc
-      mpv
+      (mpv.override { scripts = [ mpvScripts.mpris ]; })
       cosmic-files
     ];
   };

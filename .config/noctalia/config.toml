@@ -57,7 +57,7 @@ widget_order = [ "desktop-widget-0000000000000003" ]
     box_height = 16.0
     box_width = 160.0
     cx = 768.0
-    cy = 840.0
+    cy = 839.99993896484375
     output = "eDP-1"
     placement_height = 864.0
     placement_width = 1536.0
@@ -121,8 +121,8 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 788.99981689453125
-    cy = 703.99993896484375
+    cx = 788.999755859375
+    cy = 703.9998779296875
     output = "eDP-1"
     placement_height = 864.0
     placement_width = 1536.0
@@ -151,7 +151,7 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
     box_height = 0.0
     box_width = 0.0
     cx = 768.0
-    cy = 495.99990844726562
+    cy = 495.9998779296875
     output = "eDP-1"
     placement_height = 864.0
     placement_width = 1536.0
@@ -210,7 +210,7 @@ settings_window_translucent = false
     [shell.panel]
     borders = false
     control_center_placement = "floating"
-    floating_layer = "top"
+    floating_layer = "overlay"
     open_near_click_clipboard = true
     open_near_click_control_center = true
     open_near_click_session = true
@@ -236,14 +236,14 @@ settings_window_translucent = false
 builtin = "Catppuccin"
 community_palette = "Catppuccin Frappe Mauve"
 custom_palette = "01-catppuccin-mocha-mc"
-mode = "dark"
+mode = "light"
 shell_mode = "dark"
 source = "wallpaper"
 terminal_colors = "standard"
 wallpaper_scheme = "soft"
 
     [theme.templates]
-    builtin_ids = [ "btop", "hyprland" ]
+    builtin_ids = [ "btop", "hyprland", "kitty" ]
 
 [wallpaper]
 directory = "/home/hk/Pictures/walls"
@@ -251,13 +251,13 @@ transition = [ "fade" ]
 transition_duration = 2600
 
     [wallpaper.default]
-    path = "/home/hk/Pictures/walls/02. Abyssal Wave.png"
+    path = "/home/hk/Pictures/walls/13. Catppuccin Mocha.png"
 
     [wallpaper.last]
-    path = "/home/hk/Pictures/walls/02. Abyssal Wave.png"
+    path = "/home/hk/Pictures/walls/13. Catppuccin Mocha.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/hk/Pictures/walls/02. Abyssal Wave.png"
+    path = "/home/hk/Pictures/walls/13. Catppuccin Mocha.png"
 
 [widget.battery]
 display_mode = "graphic"
@@ -280,7 +280,8 @@ glyph = "brand-open-source-filled"
 
 [widget.media]
 hide_when_no_media = true
-peek = true
+peek = false
+show_progress = true
 
 [widget.network]
 show_label = false

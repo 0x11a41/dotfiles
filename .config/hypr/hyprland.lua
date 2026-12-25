@@ -7,7 +7,6 @@ local FILE_MANAGER = "cosmic-files"
 -------------------
 hl.on("hyprland.start", function()
     hl.exec_cmd("uwsm app -- noctalia")
-    hl.exec_cmd("sleep 2 && noctalia msg wallpaper-random")
 end)
 
 -------------------------------
@@ -25,6 +24,8 @@ hl.env("GDK_BACKEND", "wayland,x11,*")
 hl.env("QT_QPA_PLATFORM", "wayland;xcb")
 hl.env("SDL_VIDEODRIVER", "wayland")
 hl.env("CLUTTER_BACKEND", "wayland")
+hl.env("GDK_SCALE", "2")
+hl.env("XCURSOR_SIZE", "32")
 -----------------------
 ---- LOOK AND FEEL ----
 -----------------------
@@ -47,7 +48,7 @@ hl.config({
         inactive_opacity = 0.92,
         -- screen_shader = "crt.frag",
         shadow = { enabled = false },
-        blur = { enabled = true },
+        blur = { enabled = false },
     },
 
     animations = { enabled = true },
@@ -334,7 +335,15 @@ hl.animation({ leaf = "workspacesOut", enabled = true,  speed = 2.5 * SPEED_FAC,
 hl.animation({ leaf = "border",        enabled = true,  speed = 3.0 * SPEED_FAC,  bezier = "quick" })
 hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 4.0 * SPEED_FAC,  bezier = "quick" })
 
+-- Monitor & resolution. use nwg-displays settings app for configuring monitor
 require("monitors")
+-- unscale Xwayland
+hl.config({
+  xwayland = {
+    force_zero_scaling = true
+  }
+})
+
 
 -- For Noctalia Color templates
 require("noctalia").apply_theme()

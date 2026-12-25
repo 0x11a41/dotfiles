@@ -6,7 +6,7 @@ sound_volume = 0.9499999787658453
 order = [ "main" ]
 
     [bar.main]
-    background_opacity = 0.91999997943639755
+    background_opacity = 0.99999997764825821
     center = [ "control-center", "clock", "privacy" ]
     end = [ "tray", "brightness", "bluetooth", "network", "volume", "battery", "session", "notifications" ]
     font_family = "Adwaita Sans"
@@ -172,7 +172,7 @@ background_opacity = 0.79999998211860657
 scale = 0.85000000521540642
 
 [osd]
-background_opacity = 0.88999998010694981
+background_opacity = 0.99999997764825821
 follow_focused_output = true
 offset_y = 96
 position = "bottom_center"
@@ -243,7 +243,8 @@ terminal_colors = "standard"
 wallpaper_scheme = "soft"
 
     [theme.templates]
-    builtin_ids = [ "btop", "hyprland", "kitty" ]
+    builtin_ids = [ "btop", "helix", "hyprland", "kitty" ]
+    community_ids = [ "cosmic" ]
 
 [wallpaper]
 directory = "/home/hk/Pictures/walls"
@@ -251,13 +252,19 @@ transition = [ "fade" ]
 transition_duration = 2600
 
     [wallpaper.default]
-    path = "/home/hk/Pictures/walls/13. Catppuccin Mocha.png"
+    path = "/home/hk/Pictures/walls/03. Lucid Aurora.jpg"
 
     [wallpaper.last]
-    path = "/home/hk/Pictures/walls/13. Catppuccin Mocha.png"
+    path = "/home/hk/Pictures/walls/03. Lucid Aurora.jpg"
 
     [wallpaper.monitors.eDP-1]
+    path = "/home/hk/Pictures/walls/03. Lucid Aurora.jpg"
+
+    [[wallpaper.favorite]]
+    palette_source = "wallpaper"
     path = "/home/hk/Pictures/walls/13. Catppuccin Mocha.png"
+    theme_mode = "auto"
+    wallpaper_scheme = "soft"
 
 [widget.battery]
 display_mode = "graphic"
